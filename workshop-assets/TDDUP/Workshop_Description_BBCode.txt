@@ -1,0 +1,127 @@
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/01_main.png[/img]
+[i]A Wolf Forge Survival Experience[/i]
+
+[b]The world ended. Your vows didn't.[/b]
+
+In a world where every day could be your last, what if you had someone worth surviving for?
+
+Someone to fight beside. Someone to come home to. Someone who gives you a reason to see another sunrise.
+
+Till Death Do Us Part transforms the solitary survival experience of Project Zomboid into a shared journey of companionship, love, loyalty, and family in the midst of the Knox Event.
+
+Survival is no longer just about staying alive.
+
+[i]It's about keeping each other alive.[/i]
+
+[h2]◆ BUILT FOR PROJECT ZOMBOID 42.22.2[/h2]
+[b]Spouse Companion • Relationship Simulation • Family Survival[/b]
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/02_companionship.png[/img]
+
+Your spouse is more than another survivor following you through the apocalypse. They are your partner in a world that has lost everything.
+
+[list]
+[*]Reciprocal following and companionship
+[*]Relationship progression and immersive dialogue
+[*]Shared moments of affection and relaxation
+[*]Consensual intimacy and relationship development
+[*]Pregnancy and postpartum recovery
+[*]Family and child lifecycle systems
+[/list]
+
+Build a relationship that endures beyond the collapse of civilization.
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/03_combat.png[/img]
+
+When the dead come knocking, you don't have to face them alone.
+
+[list]
+[*]Companion melee combat and protection
+[*]Shared survival and exploration
+[*]Guarded vehicle travel
+[*]Companion movement and following behavior
+[*]Household commands and activities
+[*]Rest, relaxation and everyday companionship
+[/list]
+
+From clearing infested neighborhoods to returning home after a dangerous supply run, your spouse is part of your survival story.
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/04_home.png[/img]
+
+The apocalypse doesn't have to mean the end of everything that makes us human.
+
+Find shelter. Establish a home. Spend time together. Build a family. Create moments of peace between the horrors waiting outside your door.
+
+Till Death Do Us Part brings a personal dimension to survival, where relationships and the life you build together matter as much as your next meal.
+
+[i]Because sometimes, surviving isn't enough.[/i]
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/05_framework.png[/img]
+
+Till Death Do Us Part includes five interconnected modules:
+
+[list]
+[*][b]TDDUPCompanionCombatCore[/b] — Companion combat and protection.
+[*][b]TDDUPMarriageCompanion[/b] — Spouse companionship and relationship systems.
+[*][b]TDDUPRelaxation[/b] — Relaxation and shared activities.
+[*][b]TDDUPUnified[/b] — Unified integration of the included systems.
+[*][b]TDDUPZBFullBridge[/b] — ZombieBuddy integration.
+[/list]
+
+The Unified entry depends on the remaining four included modules.
+
+[h2]ZombieBuddy Support[/h2]
+
+Compatible with ZombieBuddy through the GitHub Bridge Launcher.
+
+ZombieBuddy is a separate Workshop framework dependency for its integration. ZombieBuddy integration and the Bridge Launcher are not required for standard TDDUP gameplay.
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/06_addons.png[/img]
+
+Optional integrations are available separately to further personalize your survival experience.
+
+[h2]Companion Dog Dialogue Bridge[/h2]
+
+Expand your companion experience with additional dialogue integration.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3754059591][b]» View Companion Dog Dialogue Bridge[/b][/url]
+
+[h2]TDDUP Compatibility Suite[/h2]
+
+Optional compatibility patches for supported third-party mods.
+
+[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846318763][b]» View Compatibility Suite[/b][/url]
+
+[h2]Optional Adult Content[/h2]
+
+The optional HF69 Adult Content module remains a separate, non-Workshop add-on and is not included in this release.
+
+The standard Workshop edition uses an implied, clothed privacy presentation for supported consensual intimacy.
+
+None of these optional add-ons are bundled with the main release.
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/07_performance.png[/img]
+
+Subscribing to this mod does NOT modify your Java heap allocation, garbage collection settings, or game launcher.
+
+Players using particularly large mod lists may benefit from a 4 GB Java heap and ZGC on suitable hardware.
+
+Optional, backup-first Windows launcher instructions are included in the release documentation. These changes are not required for all players.
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/08_support.png[/img]
+
+For installation instructions, troubleshooting, release notes, launcher information and rollback procedures, please refer to README_FIRST.txt and the docs/ directory included with the Workshop release archive.
+
+[url=https://github.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/releases/tag/42.22.2TDDUPHF84.2][b]» Official GitHub Release & Documentation[/b][/url]
+
+[b]Supported Game Version:[/b] Project Zomboid Build 42.22.2
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/09_credits.png[/img]
+
+External asset credits and acknowledgment to Zikhad and SolarEdge from that one lab for lovers.
+
+Thank you to the Project Zomboid modding community and everyone who supports, tests, and helps improve this project.
+
+[i]In a world consumed by death, choose something worth living for.[/i]
+
+[img]https://raw.githubusercontent.com/texasfox37-gitwit/PZ-Wolf-Forge-mods/main/workshop-assets/TDDUP/10_footer.png[/img]
